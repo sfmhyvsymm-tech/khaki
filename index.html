@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf8f8">
+  <meta name="description" content="Информационный сайт о профилактике туберкулёза: пути передачи, симптомы, профилактика и обследования.">
+  <title>Профилактика туберкулёза</title>
+  <style>
+    :root{
+      --ink:#173b50; --muted:#557181; --blue:#247da5; --blue2:#dff2f8;
+      --mint:#dff5ed; --mint2:#f1fbf7; --white:#fff; --line:#d7e9ed;
+      --shadow:0 14px 38px rgba(25,85,105,.09);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#effaff 0%,#f7fcfb 45%,#fff 100%);line-height:1.68}
+    a{color:#176f99}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{padding:22px 0 0}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.01em}
+    .brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#62b7d7,#8dd9c0);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 8px 20px #8acdd455}
+    .nav a{text-decoration:none;font-size:14px;font-weight:650;color:var(--muted);margin-left:18px}
+    .hero{padding:76px 0 64px;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:99px;background:#e0f5ef;color:#287d72;font-weight:750;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.06;letter-spacing:-.045em;margin:20px 0;color:#143d56}
+    .hero p{font-size:18px;color:var(--muted);max-width:650px;margin:0 0 27px}
+    .btn{display:inline-flex;align-items:center;gap:9px;background:#247da5;color:#fff;text-decoration:none;padding:13px 20px;border-radius:14px;font-weight:750;box-shadow:0 9px 22px #247da533;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#176889}
+    .hero-art{min-height:300px;border-radius:34px;background:linear-gradient(145deg,#d8f1f7,#e1f7ed);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:var(--shadow)}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:#fff8}
+    .hero-art:before{width:240px;height:240px;right:-45px;top:-65px}
+    .hero-art:after{width:170px;height:170px;left:-45px;bottom:-65px}
+    .lungs{position:relative;z-index:1;font-size:112px;filter:drop-shadow(0 12px 12px #4e9eaa33)}
+    .art-note{position:absolute;z-index:2;bottom:24px;right:24px;background:#ffffffd9;border:1px solid #fff;padding:10px 14px;border-radius:14px;font-size:13px;font-weight:750;color:#397184}
+    main{padding-bottom:70px}
+    section{scroll-margin-top:25px;margin:24px 0}
+    .section-head{margin-bottom:22px}
+    .section-head .kicker{color:#348b85;text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:.12em}
+    h2{font-size:clamp(26px,4vw,38px);line-height:1.2;letter-spacing:-.025em;margin:7px 0 0}
+    .panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}
+    .panel p{margin:0 0 16px}.panel p:last-child{margin-bottom:0}
+    .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .info-card{background:linear-gradient(145deg,#fff,#f4fbfc);border:1px solid var(--line);border-radius:21px;padding:24px}
+    .info-card .icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--blue2);font-size:22px;margin-bottom:14px}
+    .info-card h3{margin:0 0 8px;font-size:19px}.info-card p{margin:0;color:var(--muted)}
+    .symptoms{background:linear-gradient(135deg,#e5f5fb,#e7f8f0);border:1px solid #d1e9e9;border-radius:24px;padding:28px}
+    .symptoms ul{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px;padding-left:20px;margin:12px 0;color:#31586b}
+    .notice{border-left:4px solid #49a99a;padding:12px 16px;background:#effaf6;border-radius:0 12px 12px 0;color:#315f5b;margin-top:18px}
+    .video-card{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+    .video-frame{aspect-ratio:9/16;max-height:470px;width:100%;border:0;border-radius:20px;background:#dceff4}
+    .video-copy p{color:var(--muted)}
+    .video-link{display:inline-block;margin-top:8px;font-weight:750}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+    .num{width:34px;height:34px;border-radius:11px;background:#dff4ed;color:#287d72;display:grid;place-items:center;font-weight:850;margin-bottom:12px}
+    .step h3{margin:0 0 7px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:15px}
+    .cta{background:linear-gradient(120deg,#1f779d,#368f9a);color:white;border-radius:26px;padding:clamp(24px,4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .cta h2{color:white;margin:0 0 8px}.cta p{margin:0;color:#e4f5f7}
+    .cta a{background:white;color:#176b88;white-space:nowrap;box-shadow:none}
+    footer{padding:28px 0 40px;color:#66818d;font-size:13px;border-top:1px solid var(--line)}
+    footer a{font-weight:700}
+    @media(max-width:760px){
+      .nav{align-items:flex-start}.nav-links{display:none}
+      .hero{grid-template-columns:1fr;padding:52px 0 42px;gap:24px}
+      .hero-art{min-height:220px}.lungs{font-size:82px}
+      .info-grid,.video-card{grid-template-columns:1fr}
+      .symptoms ul{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+      .cta{align-items:flex-start;flex-direction:column}
+      .video-frame{max-height:520px}
+    }
+  </style>
+</head>
+<body>
+<header class="wrap">
+  <nav class="nav" aria-label="Главная навигация">
+    <div class="brand"><span class="brand-mark">+</span><span>Здоровье дыхания</span></div>
+    <div class="nav-links">
+      <a href="#about">О заболевании</a><a href="#prevention">Профилактика</a><a href="#video">Видео</a><a href="#contacts">Контакты</a>
+    </div>
+  </nav>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <span class="eyebrow">Знание помогает защитить здоровье</span>
+      <h1>Профилактика<br>туберкулёза</h1>
+      <p>Важно знать, как передаётся туберкулёз, на какие симптомы обратить внимание и почему профилактические обследования имеют значение.</p>
+      <a class="btn" href="#prevention">Узнать о профилактике <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-art" aria-label="Иллюстрация, символизирующая здоровье лёгких">
+      <div class="lungs" aria-hidden="true">🫁</div>
+      <div class="art-note">Берегите своё здоровье</div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about">
+      <div class="section-head"><div class="kicker">01 · Важно знать</div><h2>Что такое туберкулёз?</h2></div>
+      <div class="panel">
+        <p>Туберкулез – хроническое инфекционное заболевание, вызываемое микобактериями туберкулеза и характеризующееся образованием специфических очагов в различных органах и тканях, а также разнообразной клинической картиной. Чаще всего поражаются легкие, реже мочеполовая система, периферические лимфатические узлы, кожа, глаза, кости и суставы.</p>
+        <p>Возбудитель инфекции - микобактерии, которые очень устойчивы к воздействию факторов окружающей среды.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><div class="kicker">02 · Пути передачи</div><h2>Как распространяется инфекция</h2></div>
+      <div class="info-grid">
+        <article class="info-card"><div class="icon">🌬️</div><h3>Воздушный путь</h3><p>Ведущий путь распространения туберкулеза - воздушно-капельный, возможны также воздушно-пылевой. Инфекция передается вместе с микрочастицами мокроты или слюны человека с открытой формой туберкулеза.</p></article>
+        <article class="info-card"><div class="icon">🧼</div><h3>Контакт и питание</h3><p>Контактным способом могут заразиться люди, использующие посуду, белье или предметы личной гигиены больного. Также существует путь заражения через продукты питания от больного животного: мясо, молоко.</p></article>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <p>Инкубационный период, как правило, составляет 3-12 недель, в некоторых случаях он может длиться на протяжении нескольких лет.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><div class="kicker">03 · Симптомы</div><h2>На что обратить внимание</h2></div>
+      <div class="symptoms">
+        <p>Инфекция может оставаться нераспознанной очень долго, симптомы заболевания довольно схожи с другими недугами. Отмечается:</p>
+        <ul>
+          <li>недомогание и утомляемость;</li>
+          <li>повышение температуры тела до субфебрильных значений;</li>
+          <li>повышенная потливость;</li>
+          <li>кашель и одышка;</li>
+          <li>боль в грудине, которая усиливается во время кашля.</li>
+        </ul>
+        <div class="notice"><strong>Важно:</strong> при появлении таких симптомов необходимо немедленно обратиться к врачу.</div>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <p>Россия входит в число стран с наиболее неблагополучной обстановкой по туберкулезу.</p>
+      </div>
+    </section>
+
+    <section id="prevention">
+      <div class="section-head"><div class="kicker">04 · Защита здоровья</div><h2>Профилактика туберкулёза</h2></div>
+      <div class="panel">
+        <p>Первостепенное значение принадлежит социальной профилактике – это улучшение питания, решение жилищных проблем, охрана здоровья матери и ребенка, развитие массовой физкультуры и спорта, организация полноценного отдыха детей и взрослых, оздоровление экологической обстановки, обеспечение необходимых санитарно-гигиенических условий в детских учреждениях, улучшения условий труда, борьба с проф. вредностями, повышение общего культурного уровня населения, уровня его санитарной культуры и проч.</p>
+        <p>Индивидуальная профилактика туберкулеза - это прежде всего, здоровый образ жизни (закаливание организма, рациональный режим труда и отдыха, полноценное питание, с обязательным содержанием достаточного количества полноценных животных белков и витаминов, а так же отказ от вредных привычек).</p>
+        <p>Санитарная (медицинская) профилактика имеет своей целью предупреждение заражения людей туберкулезом, а также предупреждение перехода инфицирования в заболевание. К ней относится комплекс мероприятий, такие как лечение больного открытой формой туберкулеза, вакцинация и химиопрофилактика, а так же работа в очаге туберкулезной инфекции.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><div class="kicker">05 · Обследования и вакцинация</div><h2>Профилактические меры</h2></div>
+      <div class="steps">
+        <article class="step"><div class="num">1</div><h3>Обследования</h3><p>Для взрослых основным профилактическим мероприятием является флюорография, а для детей — реакция Манту и Диаскинтест.</p></article>
+        <article class="step"><div class="num">2</div><h3>Манту и Диаскинтест</h3><p>Реакция Манту — медицинская процедура, во время которой внутрикожно вводят специальное вещество туберкулин. Это совершенно безопасно для ребёнка. Манту не является прививкой, и от неё невозможно заразиться туберкулёзом. Диаскинтест — это ещё один метод диагностики туберкулёза. Этот метод так же, как и реакция Манту, не является прививкой, он безопасен и не приводит к заражению туберкулёзом.</p></article>
+        <article class="step"><div class="num">3</div><h3>Вакцинация БЦЖ</h3><p>К специфической профилактике туберкулеза относится вакцинация БЦЖ. Первичную вакцинацию осуществляют здоровым новорожденным детям на 3−7 день жизни. Ревакцинации подлежат дети в возрасте 7 и 14 лет, имеющие отрицательную реакцию на пробу Манту.</p></article>
+      </div>
+      <div class="notice">Схему обследований, вакцинации и необходимость дополнительных мер определяет медицинский специалист с учётом действующих рекомендаций и состояния здоровья.</div>
+    </section>
+
+    <section id="video">
+      <div class="section-head"><div class="kicker">06 · Посмотрите видео</div><h2>История туберкулёза</h2></div>
+      <div class="panel video-card">
+        <div class="video-copy">
+          <h3 style="font-size:23px;margin:0 0 10px">Кратко об истории заболевания</h3>
+          <p>Посмотрите видео «История туберкулеза», чтобы узнать больше об истории изучения этого заболевания.</p>
+          <a class="video-link" href="https://youtube.com/shorts/DfkuqXGiYIY?feature=share" target="_blank" rel="noopener noreferrer">Открыть видео на YouTube ↗</a>
+        </div>
+        <iframe class="video-frame" src="https://www.youtube.com/embed/DfkuqXGiYIY" title="История туберкулеза — YouTube Shorts" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <div class="cta">
+        <div>
+          <h2>Нужна консультация?</h2>
+          <p>На сайте ГБУ РС(Я) Научно-практический центр «ФТИЗИАТРИЯ» им. Е.Н. Андреева размещены номера телефонов для звонков и адреса филиалов фтизиатрии Якутска.</p>
+        </div>
+        <a class="btn" href="https://ftiz14.ru/#" target="_blank" rel="noopener noreferrer">Перейти на сайт центра ↗</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <p><strong>Помните:</strong> для профилактики заболевания ведите здоровый образ жизни, откажитесь от вредных привычек и своевременно проходите профилактические обследования.</p>
+        <p style="font-size:13px;color:#6a8792">Информация на странице носит ознакомительный характер и не заменяет консультацию врача. По вопросам диагностики и профилактики обращайтесь к медицинским специалистам.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<footer><div class="wrap">© Профилактика туберкулёза · Информационная страница</div></footer>
+</body>
+</html>
